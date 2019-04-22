@@ -1,0 +1,3 @@
+# 实验室大屏展示界面
+在线展示地址：[https://keling689.github.io/lab/mainScreen.html](https://keling689.github.io/lab/mainScreen.html)
+## 使用技术jquery echarts canvas
