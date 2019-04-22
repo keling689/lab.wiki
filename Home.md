@@ -3,4 +3,4 @@
 ## 使用技术jquery echarts canvas
 * 标题使用canvas绘制
 * 图表使用echarts
-边角样式用jquery控制
+*边角样式用jquery控制
